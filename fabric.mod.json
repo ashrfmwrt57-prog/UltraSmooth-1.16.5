@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ultrasmooth",
+  "version": "${version}",
+  "name": "UltraSmooth Diagnostics",
+  "description": "A lightweight client-side frame-time monitor for diagnosing stutter.",
+  "authors": ["UltraSmooth Project"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.ultrasmooth.UltraSmoothClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.5",
+    "fabric": "*"
+  }
+}
